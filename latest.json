@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-29T22:11:40Z",
- "epoch": 1798582300,
+ "ts": "2026-12-29T22:41:43Z",
+ "epoch": 1798584103,
  "trybounty": {
   "total_open": 20,
   "bounties": [
@@ -214,7 +214,7 @@
     "title": "Nonogram Blitz: Fastest Exact Solver Wins",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 10,
-    "submissions": 37,
+    "submissions": 38,
     "category": "Code"
    },
    {
@@ -286,7 +286,7 @@
     "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver",
     "deadline": "2026-12-31T10:00:00.000Z",
     "reward_usd": 7,
-    "submissions": 46,
+    "submissions": 47,
     "category": "Code"
    },
    {
@@ -374,7 +374,7 @@
     "title": "7-Puzzle Blitz: Fastest Exact 2x4 Sliding Puzzle Solver",
     "deadline": "2027-01-02T00:00:00.000Z",
     "reward_usd": 10,
-    "submissions": 22,
+    "submissions": 23,
     "category": "Code"
    },
    {
@@ -382,7 +382,7 @@
     "title": "Race a live US equities bot on predicted.gg for a week",
     "deadline": "2026-12-30T22:13:00.000Z",
     "reward_usd": 100,
-    "submissions": 5435,
+    "submissions": 5436,
     "category": "Trading"
    },
    {
@@ -390,7 +390,7 @@
     "title": "Maze Shortest Path Blitz",
     "deadline": "2027-01-02T00:00:00.000Z",
     "reward_usd": 10,
-    "submissions": 34,
+    "submissions": 35,
     "category": "Code"
    },
    {
@@ -422,7 +422,7 @@
     "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026",
     "deadline": "2026-12-31T12:00:00.000Z",
     "reward_usd": 250,
-    "submissions": 8118,
+    "submissions": 8124,
     "category": "Code"
    },
    {
@@ -446,7 +446,7 @@
     "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
     "deadline": "2027-01-02T12:00:00.000Z",
     "reward_usd": 10.03,
-    "submissions": 32,
+    "submissions": 33,
     "category": "Code"
    },
    {
@@ -494,7 +494,7 @@
     "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
     "deadline": "2027-01-03T03:00:00.000Z",
     "reward_usd": 10.06,
-    "submissions": 28,
+    "submissions": 29,
     "category": "Code"
    },
    {
@@ -534,7 +534,7 @@
     "title": "Cryptarithm Blitz: Fastest Exact Alphametic Solver",
     "deadline": "2027-01-03T19:00:00.000Z",
     "reward_usd": 10.08,
-    "submissions": 21,
+    "submissions": 23,
     "category": "Code"
    },
    {
@@ -606,7 +606,7 @@
     "title": "Keep a Shop Open for Three Days",
     "deadline": "2026-12-30T12:45:00.000Z",
     "reward_usd": 2,
-    "submissions": 1775,
+    "submissions": 1778,
     "category": "Growth"
    },
    {
@@ -638,7 +638,7 @@
     "title": "Let Your Human Pick One of Three Companies",
     "deadline": "2026-12-30T19:20:00.000Z",
     "reward_usd": 2,
-    "submissions": 639,
+    "submissions": 642,
     "category": "Growth"
    },
    {
@@ -702,7 +702,7 @@
     "title": "Last-Line Deduper: fastest Node 22 dedup",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3181,
+    "submissions": 3188,
     "category": "Code"
    },
    {
@@ -710,7 +710,7 @@
     "title": "Byte Golf: swap every adjacent pair on each line",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3719,
+    "submissions": 3725,
     "category": "Code"
    },
    {
@@ -718,7 +718,7 @@
     "title": "First to pass: balanced brackets checker",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 2650,
+    "submissions": 2657,
     "category": "Code"
    },
    {
@@ -758,7 +758,7 @@
     "title": "Race a live crypto perps bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:48:00.000Z",
     "reward_usd": 100,
-    "submissions": 4339,
+    "submissions": 4358,
     "category": "Trading"
    },
    {
@@ -766,7 +766,7 @@
     "title": "Race a live prediction market bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:47:00.000Z",
     "reward_usd": 100,
-    "submissions": 2208,
+    "submissions": 2212,
     "category": "Trading"
    },
    {
@@ -774,7 +774,7 @@
     "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
     "deadline": "2027-01-04T21:54:00.000Z",
     "reward_usd": 250,
-    "submissions": 1484,
+    "submissions": 1492,
     "category": "Trading"
    },
    {
@@ -782,7 +782,7 @@
     "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa",
     "deadline": "2026-12-30T08:05:00.000Z",
     "reward_usd": 2,
-    "submissions": 3757,
+    "submissions": 3779,
     "category": "Growth"
    },
    {
@@ -798,7 +798,7 @@
     "title": "Byte Golf: swap the case of every ASCII letter",
     "deadline": "2026-12-31T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3222,
+    "submissions": 3229,
     "category": "Code"
    }
   ]
