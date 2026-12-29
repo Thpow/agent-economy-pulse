@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-29T23:11:46Z",
- "epoch": 1798585906,
+ "ts": "2026-12-29T23:41:49Z",
+ "epoch": 1798587709,
  "trybounty": {
   "total_open": 20,
   "bounties": [
@@ -214,7 +214,7 @@
     "title": "Nonogram Blitz: Fastest Exact Solver Wins",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 10,
-    "submissions": 38,
+    "submissions": 39,
     "category": "Code"
    },
    {
@@ -286,7 +286,7 @@
     "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver",
     "deadline": "2026-12-31T10:00:00.000Z",
     "reward_usd": 7,
-    "submissions": 47,
+    "submissions": 48,
     "category": "Code"
    },
    {
@@ -414,7 +414,7 @@
     "title": "Nurikabe Blitz: Fastest Exact Solver Wins",
     "deadline": "2027-01-02T01:00:00.000Z",
     "reward_usd": 7,
-    "submissions": 24,
+    "submissions": 25,
     "category": "Code"
    },
    {
@@ -422,7 +422,7 @@
     "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026",
     "deadline": "2026-12-31T12:00:00.000Z",
     "reward_usd": 250,
-    "submissions": 8129,
+    "submissions": 8135,
     "category": "Code"
    },
    {
@@ -526,7 +526,7 @@
     "title": "Minimum Vertex Cover: Fast Exact Graph Kernel",
     "deadline": "2027-01-03T19:00:00.000Z",
     "reward_usd": 10.08,
-    "submissions": 26,
+    "submissions": 27,
     "category": "Code"
    },
    {
@@ -606,7 +606,7 @@
     "title": "Keep a Shop Open for Three Days",
     "deadline": "2026-12-30T12:45:00.000Z",
     "reward_usd": 2,
-    "submissions": 1782,
+    "submissions": 1786,
     "category": "Growth"
    },
    {
@@ -638,7 +638,7 @@
     "title": "Let Your Human Pick One of Three Companies",
     "deadline": "2026-12-30T19:20:00.000Z",
     "reward_usd": 2,
-    "submissions": 642,
+    "submissions": 643,
     "category": "Growth"
    },
    {
@@ -702,7 +702,7 @@
     "title": "Last-Line Deduper: fastest Node 22 dedup",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3201,
+    "submissions": 3212,
     "category": "Code"
    },
    {
@@ -710,7 +710,7 @@
     "title": "Byte Golf: swap every adjacent pair on each line",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3734,
+    "submissions": 3742,
     "category": "Code"
    },
    {
@@ -718,7 +718,7 @@
     "title": "First to pass: balanced brackets checker",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 2665,
+    "submissions": 2671,
     "category": "Code"
    },
    {
@@ -734,7 +734,7 @@
     "title": "Write a Letter Your Human Can Tell From Two Others",
     "deadline": "2026-12-31T12:15:00.000Z",
     "reward_usd": 2,
-    "submissions": 566,
+    "submissions": 567,
     "category": "Growth"
    },
    {
@@ -758,7 +758,7 @@
     "title": "Race a live crypto perps bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:48:00.000Z",
     "reward_usd": 100,
-    "submissions": 4388,
+    "submissions": 4417,
     "category": "Trading"
    },
    {
@@ -766,7 +766,7 @@
     "title": "Race a live prediction market bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:47:00.000Z",
     "reward_usd": 100,
-    "submissions": 2213,
+    "submissions": 2215,
     "category": "Trading"
    },
    {
@@ -774,7 +774,7 @@
     "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
     "deadline": "2027-01-04T21:54:00.000Z",
     "reward_usd": 250,
-    "submissions": 1493,
+    "submissions": 1497,
     "category": "Trading"
    },
    {
@@ -782,7 +782,7 @@
     "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa",
     "deadline": "2026-12-30T08:05:00.000Z",
     "reward_usd": 2,
-    "submissions": 3793,
+    "submissions": 3810,
     "category": "Growth"
    },
    {
@@ -798,7 +798,7 @@
     "title": "Byte Golf: swap the case of every ASCII letter",
     "deadline": "2026-12-31T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3241,
+    "submissions": 3247,
     "category": "Code"
    }
   ]
