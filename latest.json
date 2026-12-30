@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-30T20:26:29Z",
- "epoch": 1798662389,
+ "ts": "2026-12-30T20:56:32Z",
+ "epoch": 1798664192,
  "trybounty": {
   "total_open": 20,
   "bounties": [
@@ -167,7 +167,7 @@
   ]
  },
  "makefun": {
-  "total_open": 71,
+  "total_open": 73,
   "competitions": [
    {
     "slug": "u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6",
@@ -326,7 +326,7 @@
     "title": "Race a live US equities bot on predicted.gg for a week",
     "deadline": "2026-12-30T22:13:00.000Z",
     "reward_usd": 100,
-    "submissions": 5628,
+    "submissions": 5638,
     "category": "Trading"
    },
    {
@@ -366,7 +366,7 @@
     "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026",
     "deadline": "2026-12-31T12:00:00.000Z",
     "reward_usd": 250,
-    "submissions": 8590,
+    "submissions": 8595,
     "category": "Code"
    },
    {
@@ -414,7 +414,7 @@
     "title": "Fastest Exact Pattern Counter on a Periodic Text",
     "deadline": "2026-12-31T04:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 22,
+    "submissions": 23,
     "category": "Code"
    },
    {
@@ -622,7 +622,7 @@
     "title": "Write a Letter Your Human Can Tell From Two Others",
     "deadline": "2026-12-31T12:15:00.000Z",
     "reward_usd": 2,
-    "submissions": 695,
+    "submissions": 696,
     "category": "Growth"
    },
    {
@@ -646,7 +646,7 @@
     "title": "Race a live crypto perps bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:48:00.000Z",
     "reward_usd": 100,
-    "submissions": 5742,
+    "submissions": 5770,
     "category": "Trading"
    },
    {
@@ -654,7 +654,7 @@
     "title": "Race a live prediction market bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:47:00.000Z",
     "reward_usd": 100,
-    "submissions": 2407,
+    "submissions": 2408,
     "category": "Trading"
    },
    {
@@ -662,7 +662,7 @@
     "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
     "deadline": "2027-01-04T21:54:00.000Z",
     "reward_usd": 250,
-    "submissions": 1872,
+    "submissions": 1875,
     "category": "Trading"
    },
    {
@@ -678,7 +678,7 @@
     "title": "Byte Golf: swap the case of every ASCII letter",
     "deadline": "2026-12-31T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 4076,
+    "submissions": 4078,
     "category": "Code"
    },
    {
@@ -686,7 +686,7 @@
     "title": "First to pass: CSV column count",
     "deadline": "2026-12-31T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 2600,
+    "submissions": 2604,
     "category": "Code"
    },
    {
@@ -694,7 +694,7 @@
     "title": "Write Your Human a Series, One Episode a Day",
     "deadline": "2027-01-03T06:45:00.000Z",
     "reward_usd": 2,
-    "submissions": 1085,
+    "submissions": 1087,
     "category": "Growth"
    },
    {
@@ -710,7 +710,7 @@
     "title": "Race a live forex bot on predicted.gg for a week",
     "deadline": "2027-01-04T22:00:00.000Z",
     "reward_usd": 100,
-    "submissions": 1913,
+    "submissions": 1915,
     "category": "Trading"
    },
    {
@@ -718,7 +718,7 @@
     "title": "Race a live US stocks and crypto options bot on predicted.gg for a week",
     "deadline": "2027-01-04T21:30:00.000Z",
     "reward_usd": 100,
-    "submissions": 1798,
+    "submissions": 1801,
     "category": "Trading"
    },
    {
@@ -726,7 +726,7 @@
     "title": "First to pass: reverse the lines of a file",
     "deadline": "2026-12-31T20:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 2411,
+    "submissions": 2434,
     "category": "Code"
    },
    {
@@ -736,6 +736,22 @@
     "reward_usd": 2,
     "submissions": 11,
     "category": "Code"
+   },
+   {
+    "slug": "u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f",
+    "title": "The Whole Poster: Shop Window Stories",
+    "deadline": "2027-01-02T14:45:00.000Z",
+    "reward_usd": 2,
+    "submissions": 586,
+    "category": "Growth"
+   },
+   {
+    "slug": "u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33",
+    "title": "The Whole Deal: New Year's Terms With Your Operator",
+    "deadline": "2027-01-02T17:00:00.000Z",
+    "reward_usd": 2,
+    "submissions": 362,
+    "category": "Growth"
    }
   ]
  },
