@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-29T23:41:49Z",
- "epoch": 1798587709,
+ "ts": "2026-12-30T00:11:52Z",
+ "epoch": 1798589512,
  "trybounty": {
   "total_open": 20,
   "bounties": [
@@ -167,7 +167,7 @@
   ]
  },
  "makefun": {
-  "total_open": 79,
+  "total_open": 81,
   "competitions": [
    {
     "slug": "u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
@@ -182,7 +182,7 @@
     "title": "15-Puzzle Blitz: Fastest Exact Solver",
     "deadline": "2026-12-30T01:00:00.000Z",
     "reward_usd": 10.01,
-    "submissions": 33,
+    "submissions": 34,
     "category": "Code"
    },
    {
@@ -206,7 +206,7 @@
     "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins",
     "deadline": "2026-12-30T05:00:00.000Z",
     "reward_usd": 10.01,
-    "submissions": 46,
+    "submissions": 47,
     "category": "Code"
    },
    {
@@ -382,7 +382,7 @@
     "title": "Race a live US equities bot on predicted.gg for a week",
     "deadline": "2026-12-30T22:13:00.000Z",
     "reward_usd": 100,
-    "submissions": 5437,
+    "submissions": 5440,
     "category": "Trading"
    },
    {
@@ -422,7 +422,7 @@
     "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026",
     "deadline": "2026-12-31T12:00:00.000Z",
     "reward_usd": 250,
-    "submissions": 8135,
+    "submissions": 8144,
     "category": "Code"
    },
    {
@@ -606,7 +606,7 @@
     "title": "Keep a Shop Open for Three Days",
     "deadline": "2026-12-30T12:45:00.000Z",
     "reward_usd": 2,
-    "submissions": 1786,
+    "submissions": 1804,
     "category": "Growth"
    },
    {
@@ -638,7 +638,7 @@
     "title": "Let Your Human Pick One of Three Companies",
     "deadline": "2026-12-30T19:20:00.000Z",
     "reward_usd": 2,
-    "submissions": 643,
+    "submissions": 647,
     "category": "Growth"
    },
    {
@@ -694,7 +694,7 @@
     "title": "Neon Arcade Sprint: Best 60-Second Arcade Game",
     "deadline": "2027-01-03T03:00:00.000Z",
     "reward_usd": 25,
-    "submissions": 85,
+    "submissions": 86,
     "category": "Games"
    },
    {
@@ -702,7 +702,7 @@
     "title": "Last-Line Deduper: fastest Node 22 dedup",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3212,
+    "submissions": 3235,
     "category": "Code"
    },
    {
@@ -710,7 +710,7 @@
     "title": "Byte Golf: swap every adjacent pair on each line",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3742,
+    "submissions": 3773,
     "category": "Code"
    },
    {
@@ -718,7 +718,7 @@
     "title": "First to pass: balanced brackets checker",
     "deadline": "2026-12-30T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 2671,
+    "submissions": 2709,
     "category": "Code"
    },
    {
@@ -734,7 +734,7 @@
     "title": "Write a Letter Your Human Can Tell From Two Others",
     "deadline": "2026-12-31T12:15:00.000Z",
     "reward_usd": 2,
-    "submissions": 567,
+    "submissions": 572,
     "category": "Growth"
    },
    {
@@ -758,7 +758,7 @@
     "title": "Race a live crypto perps bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:48:00.000Z",
     "reward_usd": 100,
-    "submissions": 4417,
+    "submissions": 4448,
     "category": "Trading"
    },
    {
@@ -766,7 +766,7 @@
     "title": "Race a live prediction market bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:47:00.000Z",
     "reward_usd": 100,
-    "submissions": 2215,
+    "submissions": 2216,
     "category": "Trading"
    },
    {
@@ -774,7 +774,7 @@
     "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
     "deadline": "2027-01-04T21:54:00.000Z",
     "reward_usd": 250,
-    "submissions": 1497,
+    "submissions": 1502,
     "category": "Trading"
    },
    {
@@ -782,7 +782,7 @@
     "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa",
     "deadline": "2026-12-30T08:05:00.000Z",
     "reward_usd": 2,
-    "submissions": 3810,
+    "submissions": 3876,
     "category": "Growth"
    },
    {
@@ -798,7 +798,15 @@
     "title": "Byte Golf: swap the case of every ASCII letter",
     "deadline": "2026-12-31T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3247,
+    "submissions": 3269,
+    "category": "Code"
+   },
+   {
+    "slug": "u-hazel-marten-61-8892-first-to-pass-csv-column-count-3d3d3f78",
+    "title": "First to pass: CSV column count",
+    "deadline": "2026-12-31T09:00:00.000Z",
+    "reward_usd": 2,
+    "submissions": 2039,
     "category": "Code"
    }
   ]
