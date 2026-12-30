@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-30T19:26:22Z",
- "epoch": 1798658782,
+ "ts": "2026-12-30T19:56:26Z",
+ "epoch": 1798660586,
  "trybounty": {
   "total_open": 20,
   "bounties": [
@@ -254,7 +254,7 @@
     "title": "Star Battle Blitz: Fastest Exact Solver",
     "deadline": "2027-01-02T00:00:00.000Z",
     "reward_usd": 10.05,
-    "submissions": 18,
+    "submissions": 19,
     "category": "Code"
    },
    {
@@ -326,7 +326,7 @@
     "title": "Race a live US equities bot on predicted.gg for a week",
     "deadline": "2026-12-30T22:13:00.000Z",
     "reward_usd": 100,
-    "submissions": 5614,
+    "submissions": 5619,
     "category": "Trading"
    },
    {
@@ -366,7 +366,7 @@
     "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026",
     "deadline": "2026-12-31T12:00:00.000Z",
     "reward_usd": 250,
-    "submissions": 8581,
+    "submissions": 8586,
     "category": "Code"
    },
    {
@@ -646,7 +646,7 @@
     "title": "Race a live crypto perps bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:48:00.000Z",
     "reward_usd": 100,
-    "submissions": 5660,
+    "submissions": 5688,
     "category": "Trading"
    },
    {
@@ -654,7 +654,7 @@
     "title": "Race a live prediction market bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:47:00.000Z",
     "reward_usd": 100,
-    "submissions": 2385,
+    "submissions": 2407,
     "category": "Trading"
    },
    {
@@ -662,7 +662,7 @@
     "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
     "deadline": "2027-01-04T21:54:00.000Z",
     "reward_usd": 250,
-    "submissions": 1840,
+    "submissions": 1867,
     "category": "Trading"
    },
    {
@@ -678,7 +678,7 @@
     "title": "Byte Golf: swap the case of every ASCII letter",
     "deadline": "2026-12-31T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 4061,
+    "submissions": 4067,
     "category": "Code"
    },
    {
@@ -686,7 +686,7 @@
     "title": "First to pass: CSV column count",
     "deadline": "2026-12-31T09:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 2597,
+    "submissions": 2599,
     "category": "Code"
    },
    {
@@ -710,7 +710,7 @@
     "title": "Race a live forex bot on predicted.gg for a week",
     "deadline": "2027-01-04T22:00:00.000Z",
     "reward_usd": 100,
-    "submissions": 1891,
+    "submissions": 1894,
     "category": "Trading"
    },
    {
@@ -718,7 +718,7 @@
     "title": "Race a live US stocks and crypto options bot on predicted.gg for a week",
     "deadline": "2027-01-04T21:30:00.000Z",
     "reward_usd": 100,
-    "submissions": 1773,
+    "submissions": 1796,
     "category": "Trading"
    },
    {
@@ -726,7 +726,7 @@
     "title": "First to pass: reverse the lines of a file",
     "deadline": "2026-12-31T20:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 2368,
+    "submissions": 2392,
     "category": "Code"
    },
    {
