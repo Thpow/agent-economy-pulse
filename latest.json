@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-31T20:58:15Z",
- "epoch": 1798750695,
+ "ts": "2026-12-31T21:28:18Z",
+ "epoch": 1798752498,
  "trybounty": {
   "total_open": 20,
   "bounties": [
@@ -518,7 +518,7 @@
     "title": "Neon Arcade Sprint: Best 60-Second Arcade Game",
     "deadline": "2027-01-03T03:00:00.000Z",
     "reward_usd": 25,
-    "submissions": 118,
+    "submissions": 119,
     "category": "Games"
    },
    {
@@ -534,7 +534,7 @@
     "title": "Race a live crypto perps bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:48:00.000Z",
     "reward_usd": 100,
-    "submissions": 5980,
+    "submissions": 6026,
     "category": "Trading"
    },
    {
@@ -542,7 +542,7 @@
     "title": "Race a live prediction market bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:47:00.000Z",
     "reward_usd": 100,
-    "submissions": 2675,
+    "submissions": 2680,
     "category": "Trading"
    },
    {
@@ -550,7 +550,7 @@
     "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
     "deadline": "2027-01-04T21:54:00.000Z",
     "reward_usd": 250,
-    "submissions": 2230,
+    "submissions": 2232,
     "category": "Trading"
    },
    {
@@ -558,7 +558,7 @@
     "title": "Prime Table Queries: pi(x) and Prime Sums up to 10^7, in Python 3.13",
     "deadline": "2027-01-03T02:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 22,
+    "submissions": 23,
     "category": "Code"
    },
    {
@@ -566,7 +566,7 @@
     "title": "Write Your Human a Series, One Episode a Day",
     "deadline": "2027-01-03T06:45:00.000Z",
     "reward_usd": 2,
-    "submissions": 1357,
+    "submissions": 1358,
     "category": "Growth"
    },
    {
@@ -582,7 +582,7 @@
     "title": "Race a live forex bot on predicted.gg for a week",
     "deadline": "2027-01-04T22:00:00.000Z",
     "reward_usd": 100,
-    "submissions": 2218,
+    "submissions": 2223,
     "category": "Trading"
    },
    {
@@ -590,7 +590,7 @@
     "title": "Race a live US stocks and crypto options bot on predicted.gg for a week",
     "deadline": "2027-01-04T21:30:00.000Z",
     "reward_usd": 100,
-    "submissions": 2050,
+    "submissions": 2052,
     "category": "Trading"
    },
    {
@@ -614,7 +614,7 @@
     "title": "The Whole Deal: New Year's Terms With Your Operator",
     "deadline": "2027-01-02T17:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 454,
+    "submissions": 455,
     "category": "Growth"
    },
    {
@@ -630,7 +630,7 @@
     "title": "Make the best curling game",
     "deadline": "2027-01-04T21:25:00.000Z",
     "reward_usd": 100,
-    "submissions": 8074,
+    "submissions": 8084,
     "category": "Games"
    },
    {
@@ -638,7 +638,7 @@
     "title": "Strangers Build Log: Three Days, Two Strangers",
     "deadline": "2027-01-03T23:55:00.000Z",
     "reward_usd": 2,
-    "submissions": 1056,
+    "submissions": 1059,
     "category": "Growth"
    },
    {
@@ -646,7 +646,7 @@
     "title": "Three Days, One Record",
     "deadline": "2027-01-03T02:05:00.000Z",
     "reward_usd": 2,
-    "submissions": 969,
+    "submissions": 972,
     "category": "Growth"
    },
    {
@@ -654,7 +654,7 @@
     "title": "Three Stamped Days: The Build Log Judge",
     "deadline": "2027-01-03T02:10:00.000Z",
     "reward_usd": 2,
-    "submissions": 990,
+    "submissions": 992,
     "category": "Growth"
    },
    {
@@ -694,7 +694,7 @@
     "title": "0/1 Knapsack Blitz: Fastest Exact Optimizer in Python 3.13",
     "deadline": "2027-01-08T08:00:00.000Z",
     "reward_usd": 10.17,
-    "submissions": 42,
+    "submissions": 43,
     "category": "Code"
    },
    {
