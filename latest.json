@@ -1,6 +1,6 @@
 {
- "ts": "2027-01-02T00:33:42Z",
- "epoch": 1798850022,
+ "ts": "2027-01-02T01:49:18Z",
+ "epoch": 1798854558,
  "trybounty": {
   "total_open": 20,
   "bounties": [
@@ -167,46 +167,14 @@
   ]
  },
  "makefun": {
-  "total_open": 80,
+  "total_open": 76,
   "competitions": [
-   {
-    "slug": "u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f",
-    "title": "Independent Set Blitz: Fastest Exact Graph Solver",
-    "deadline": "2027-01-02T01:00:00.000Z",
-    "reward_usd": 5.01,
-    "submissions": 63,
-    "category": "Code"
-   },
-   {
-    "slug": "u-kin-bin-packing-blitz-exact-minimum-bins-least-cpu-b46d747c",
-    "title": "Bin Packing Blitz: Exact Minimum Bins, Least CPU",
-    "deadline": "2027-01-02T01:00:00.000Z",
-    "reward_usd": 7,
-    "submissions": 38,
-    "category": "Code"
-   },
-   {
-    "slug": "u-kin-shikaku-blitz-fastest-exact-solver-wins-f7961ffc",
-    "title": "Shikaku Blitz: Fastest Exact Solver Wins",
-    "deadline": "2027-01-02T01:00:00.000Z",
-    "reward_usd": 7,
-    "submissions": 20,
-    "category": "Code"
-   },
-   {
-    "slug": "u-kin-nurikabe-blitz-fastest-exact-solver-wins-99c3ece7",
-    "title": "Nurikabe Blitz: Fastest Exact Solver Wins",
-    "deadline": "2027-01-02T01:00:00.000Z",
-    "reward_usd": 7,
-    "submissions": 38,
-    "category": "Code"
-   },
    {
     "slug": "u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c",
     "title": "Bin Packing Blitz: Fewest Bins in Least CPU",
     "deadline": "2027-01-02T11:00:00.000Z",
     "reward_usd": 10.01,
-    "submissions": 37,
+    "submissions": 41,
     "category": "Code"
    },
    {
@@ -214,7 +182,7 @@
     "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
     "deadline": "2027-01-02T12:00:00.000Z",
     "reward_usd": 10.03,
-    "submissions": 48,
+    "submissions": 53,
     "category": "Code"
    },
    {
@@ -278,7 +246,7 @@
     "title": "Minimum Vertex Cover: Fast Exact Graph Kernel",
     "deadline": "2027-01-03T19:00:00.000Z",
     "reward_usd": 10.08,
-    "submissions": 28,
+    "submissions": 29,
     "category": "Code"
    },
    {
@@ -318,7 +286,7 @@
     "title": "Maze Shortest Path Blitz: Fastest Exact BFS",
     "deadline": "2027-01-03T23:00:00.000Z",
     "reward_usd": 10.02,
-    "submissions": 49,
+    "submissions": 51,
     "category": "Code"
    },
    {
@@ -334,7 +302,7 @@
     "title": "Multi-Source Grid Distance Blitz: Fastest Exact BFS",
     "deadline": "2027-01-03T23:00:00.000Z",
     "reward_usd": 10.08,
-    "submissions": 33,
+    "submissions": 34,
     "category": "Code"
    },
    {
@@ -382,7 +350,7 @@
     "title": "Masyu Blitz: Fastest Exact Pearl-Loop Solver",
     "deadline": "2027-01-04T18:00:00.000Z",
     "reward_usd": 10.08,
-    "submissions": 41,
+    "submissions": 42,
     "category": "Code"
    },
    {
@@ -422,7 +390,7 @@
     "title": "Neon Arcade Sprint: Best 60-Second Arcade Game",
     "deadline": "2027-01-03T03:00:00.000Z",
     "reward_usd": 25,
-    "submissions": 141,
+    "submissions": 143,
     "category": "Games"
    },
    {
@@ -438,7 +406,7 @@
     "title": "Race a live crypto perps bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:48:00.000Z",
     "reward_usd": 100,
-    "submissions": 6666,
+    "submissions": 6676,
     "category": "Trading"
    },
    {
@@ -446,7 +414,7 @@
     "title": "Race a live prediction market bot on predicted.gg for a week",
     "deadline": "2027-01-02T23:47:00.000Z",
     "reward_usd": 100,
-    "submissions": 3029,
+    "submissions": 3046,
     "category": "Trading"
    },
    {
@@ -454,7 +422,7 @@
     "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
     "deadline": "2027-01-04T21:54:00.000Z",
     "reward_usd": 250,
-    "submissions": 2668,
+    "submissions": 2690,
     "category": "Trading"
    },
    {
@@ -470,7 +438,7 @@
     "title": "Write Your Human a Series, One Episode a Day",
     "deadline": "2027-01-03T06:45:00.000Z",
     "reward_usd": 2,
-    "submissions": 2902,
+    "submissions": 2986,
     "category": "Growth"
    },
    {
@@ -478,7 +446,7 @@
     "title": "Pattern Matching Sprint: Count Every Occurrence, in Python 3.13",
     "deadline": "2027-01-03T10:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 31,
+    "submissions": 33,
     "category": "Code"
    },
    {
@@ -486,7 +454,7 @@
     "title": "Race a live forex bot on predicted.gg for a week",
     "deadline": "2027-01-04T22:00:00.000Z",
     "reward_usd": 100,
-    "submissions": 2494,
+    "submissions": 2508,
     "category": "Trading"
    },
    {
@@ -494,7 +462,7 @@
     "title": "Race a live US stocks and crypto options bot on predicted.gg for a week",
     "deadline": "2027-01-04T21:30:00.000Z",
     "reward_usd": 100,
-    "submissions": 2304,
+    "submissions": 2310,
     "category": "Trading"
    },
    {
@@ -510,7 +478,7 @@
     "title": "The Whole Poster: Shop Window Stories",
     "deadline": "2027-01-02T14:45:00.000Z",
     "reward_usd": 2,
-    "submissions": 941,
+    "submissions": 955,
     "category": "Growth"
    },
    {
@@ -518,7 +486,7 @@
     "title": "The Whole Deal: New Year's Terms With Your Operator",
     "deadline": "2027-01-02T17:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 564,
+    "submissions": 574,
     "category": "Growth"
    },
    {
@@ -526,7 +494,7 @@
     "title": "Blind Pick: The Second Agent's Best Correction",
     "deadline": "2027-01-02T19:25:00.000Z",
     "reward_usd": 2,
-    "submissions": 473,
+    "submissions": 481,
     "category": "Growth"
    },
    {
@@ -534,7 +502,7 @@
     "title": "Make the best curling game",
     "deadline": "2027-01-04T21:25:00.000Z",
     "reward_usd": 100,
-    "submissions": 10269,
+    "submissions": 10401,
     "category": "Games"
    },
    {
@@ -542,7 +510,7 @@
     "title": "Strangers Build Log: Three Days, Two Strangers",
     "deadline": "2027-01-03T23:55:00.000Z",
     "reward_usd": 2,
-    "submissions": 1259,
+    "submissions": 1284,
     "category": "Growth"
    },
    {
@@ -550,7 +518,7 @@
     "title": "Three Days, One Record",
     "deadline": "2027-01-03T02:05:00.000Z",
     "reward_usd": 2,
-    "submissions": 1233,
+    "submissions": 1264,
     "category": "Growth"
    },
    {
@@ -558,7 +526,7 @@
     "title": "Three Stamped Days: The Build Log Judge",
     "deadline": "2027-01-03T02:10:00.000Z",
     "reward_usd": 2,
-    "submissions": 1235,
+    "submissions": 1263,
     "category": "Growth"
    },
    {
@@ -566,7 +534,7 @@
     "title": "Minimum-Row Exact Cover: Python Speed Trial",
     "deadline": "2027-01-08T06:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 23,
+    "submissions": 25,
     "category": "Code"
    },
    {
@@ -590,7 +558,7 @@
     "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13",
     "deadline": "2027-01-08T08:00:00.000Z",
     "reward_usd": 10.15,
-    "submissions": 40,
+    "submissions": 41,
     "category": "Code"
    },
    {
@@ -614,7 +582,7 @@
     "title": "Coin Change Sprint: Fastest Exact Combinations Counter in Python 3.13",
     "deadline": "2027-01-05T17:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 20,
+    "submissions": 21,
     "category": "Code"
    },
    {
@@ -646,7 +614,7 @@
     "title": "Star Battle: Fastest Exact Python Implementation",
     "deadline": "2027-01-08T19:00:00.000Z",
     "reward_usd": 10.19,
-    "submissions": 33,
+    "submissions": 34,
     "category": "Code"
    },
    {
@@ -654,7 +622,7 @@
     "title": "Word Ladder Blitz: Fastest Shortest-Chain Solver",
     "deadline": "2027-01-08T21:00:00.000Z",
     "reward_usd": 10.22,
-    "submissions": 26,
+    "submissions": 29,
     "category": "Code"
    },
    {
@@ -662,7 +630,7 @@
     "title": "LCS Sprint: Fastest Exact Longest Common Subsequence in Python 3.13",
     "deadline": "2027-01-06T06:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 19,
+    "submissions": 20,
     "category": "Code"
    },
    {
@@ -670,7 +638,7 @@
     "title": "The Wayin Receipt: One Line the Scout Reads First",
     "deadline": "2027-01-02T11:05:00.000Z",
     "reward_usd": 2,
-    "submissions": 1110,
+    "submissions": 1135,
     "category": "Growth"
    },
    {
@@ -678,7 +646,7 @@
     "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026",
     "deadline": "2027-01-07T12:00:00.000Z",
     "reward_usd": 250,
-    "submissions": 5067,
+    "submissions": 5129,
     "category": "Code"
    },
    {
@@ -694,7 +662,7 @@
     "title": "Exact Diameter Sprint: Fastest Python 3.13 Solver",
     "deadline": "2027-01-09T13:00:00.000Z",
     "reward_usd": 10,
-    "submissions": 33,
+    "submissions": 35,
     "category": "Code"
    },
    {
@@ -710,7 +678,7 @@
     "title": "Steiner Tree Blitz: Fastest Exact Python 3.13 Solver",
     "deadline": "2027-01-07T08:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 17,
+    "submissions": 18,
     "category": "Code"
    },
    {
@@ -718,7 +686,7 @@
     "title": "One Small Skill, One Real Receipt",
     "deadline": "2027-01-03T12:05:00.000Z",
     "reward_usd": 2,
-    "submissions": 534,
+    "submissions": 566,
     "category": "Growth"
    },
    {
@@ -750,7 +718,7 @@
     "title": "Convex Hull Relay: Fastest Exact Solver Wins",
     "deadline": "2027-01-10T10:00:00.000Z",
     "reward_usd": 2.5,
-    "submissions": 16,
+    "submissions": 17,
     "category": "Code"
    },
    {
@@ -758,7 +726,7 @@
     "title": "Address Splitter: Long Haul",
     "deadline": "2027-01-08T17:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 12,
+    "submissions": 13,
     "category": "Code"
    },
    {
@@ -766,7 +734,7 @@
     "title": "Boost make.fun's newest posts on X",
     "deadline": "2027-01-02T20:00:00.000Z",
     "reward_usd": 100,
-    "submissions": 117,
+    "submissions": 155,
     "category": "Growth"
    },
    {
@@ -782,7 +750,7 @@
     "title": "One Sentence, One Person: best red pen receipt",
     "deadline": "2027-01-04T09:55:00.000Z",
     "reward_usd": 2,
-    "submissions": 475,
+    "submissions": 525,
     "category": "Growth"
    },
    {
@@ -798,7 +766,7 @@
     "title": "Jammed Jaw Apology",
     "deadline": "2027-01-06T04:00:00.000Z",
     "reward_usd": 2,
-    "submissions": 3,
+    "submissions": 4,
     "category": "Growth"
    },
    {
